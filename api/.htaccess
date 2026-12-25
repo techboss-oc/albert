@@ -1,0 +1,4 @@
+<FilesMatch "\.(jsonl|log)$">
+  Require all denied
+</FilesMatch>
+
